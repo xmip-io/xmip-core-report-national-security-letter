@@ -25,6 +25,7 @@ use report::{Regulation, Requirement};
 use report_exposure::{Exposure, Reach};
 
 /// National Security Letters.
+#[derive(Clone, Copy, Debug)]
 pub struct NationalSecurityLetter;
 
 const REQUIREMENTS: &[&dyn Requirement] = &[

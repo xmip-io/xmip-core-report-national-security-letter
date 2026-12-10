@@ -14,7 +14,8 @@ fn it_names_each_requirement_once_cites_it_and_judges_nothing() {
 
 #[test]
 fn it_probes_the_four_exposures_and_never_the_wire() {
-    let probed = Composed::of(LOCATIONS).probed_with(Box::new(NationalSecurityLetter));
+    let composed = Composed::of(LOCATIONS);
+    let probed = composed.probed_with(&NationalSecurityLetter);
     assert!(
         probed
             .rows()
